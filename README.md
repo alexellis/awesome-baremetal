@@ -111,10 +111,12 @@ Orchestration of Virtual Machines (VMs) using KVM.
 
 ## Storage for bare-metal
 
+* [Garage](https://garagehq.deuxfleurs.fr/) - S3-compatible object store for small self-hosted geo-distributed deployments.
+* [Minio](https://min.io/) - AGPLv3 and commercial license for Object Storage.
 * [OpenEBS](https://openebs.io/) - "Open Source Container Attached Storage, simplifies running Stateful Applications on Kubernetes.
 * [Rook](https://rook.io/) - "Open-Source, Cloud-Native Storage Orchestrator for Kubernetes"
 * [SeaweedFS](https://github.com/seaweedfs/seaweedfs) - Apache 2.0 - "SeaweedFS is a fast distributed storage system for blobs, objects, files, and data lake, for billions of files"
-* [Minio](https://min.io/) - AGPLv3 and commercial license for Object Storage.
+
 
 ## Appendix
 
