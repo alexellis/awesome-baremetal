@@ -44,6 +44,7 @@ Curator: [Alex Ellis](https://www.alexellis.io) - founder of [OpenFaaS](https://
 * [Sidero Labs](https://www.siderolabs.com/platform/bare-metal-kubernetes-sidero/) - (Formerly known as Talos Systems) "A New Tool for Kubernetes Bare Metal" - with ClusterAPI support
 * [Tinkerbell](https://tinkerbell.org) - "Tinkerbell is a bare metal provisioning engine. It’s built and maintained with love by the team at Equinix Metal."
 * [Warewulf](https://github.com/warewulf/warewulf) - "Warewulf is a stateless and diskless container operating system provisioning system for large clusters of bare metal and/or virtual systems."
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes management console; deploy and manage workloads across bare-metal and edge clusters with GitOps, observability and AI-assisted operations.
 
 ### Inactive projects
 
