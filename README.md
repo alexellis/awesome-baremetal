@@ -44,6 +44,7 @@ Curator: [Alex Ellis](https://www.alexellis.io) - founder of [OpenFaaS](https://
 * [Sidero Labs](https://www.siderolabs.com/platform/bare-metal-kubernetes-sidero/) - (Formerly known as Talos Systems) "A New Tool for Kubernetes Bare Metal" - with ClusterAPI support
 * [Tinkerbell](https://tinkerbell.org) - "Tinkerbell is a bare metal provisioning engine. It’s built and maintained with love by the team at Equinix Metal."
 * [Warewulf](https://github.com/warewulf/warewulf) - "Warewulf is a stateless and diskless container operating system provisioning system for large clusters of bare metal and/or virtual systems."
+* [redfish-python-sdk](https://github.com/rednote-infra/redfish-python-sdk) - "An open-source Python SDK providing typed, high-level APIs for managing Redfish-compatible BMCs, including hardware inventory, power control, boot management, event subscriptions, and common OEM extensions."
 
 ### Inactive projects
 
